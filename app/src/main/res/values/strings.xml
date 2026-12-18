@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">چاکر فقیر</string>
+    <string name="book_title">چاکر فقیر عرف سلیمان کی سچی کہانی</string>
+    <string name="book_subtitle">ایک سچی اور تاریخی داستان</string>
+    <string name="writer_label">مصنف:</string>
+    <string name="writer_name">ایس بی سمیر بگٹی</string>
+    <string name="helper_label">معاون:</string>
+    <string name="helper_name">گلزار بگٹی</string>
+    <string name="toc_title">فہرستِ مضامین</string>
+    <string name="khatam_shud">ختم شد</string>
+    <string name="cd_book_ornament">کتابی سرورق کا نقش</string>
+    <string name="cd_toc_button">فہرست</string>
+    <string name="cd_settings_button">مطالعہ کی ترتیبات</string>
+    <string name="cd_previous_page">پچھلا صفحہ</string>
+    <string name="cd_next_page">اگلا صفحہ</string>
+</resources>

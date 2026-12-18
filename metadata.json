@@ -1,0 +1,6 @@
+{
+  "name": "چاکر فقیر",
+  "description": "چاکر فقیر عرف سلیمان کی سچی کہانی — مصنف: ایس بی سمیر بگٹی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
